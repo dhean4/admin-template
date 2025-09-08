@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     @@include("partials/title-meta.html", {"sub-title": "Reviews"})
+
+     @@include("partials/head-css.html")
+</head>
+
+<body>
+
+     <!-- START Wrapper -->
+     <div class="wrapper">
+
+          @@include("partials/menu.html")
+
+          <!-- ==================================================== -->
+          <!-- Start right Content here -->
+          <!-- ==================================================== -->
+          <div class="page-content">
+
+               <!-- Start Container Fluid -->
+               <div class="container-fluid">
+
+                    @@include("partials/page-title.html", {"title": "Real Estate", "sub-title": "Reviews"})
+
+                    <div class="row">
+                         <div class="col-xl-12">
+                              <div class="card">
+                                   <div class="card-header d-flex justify-content-between align-items-center border-bottom">
+                                        <div>
+                                             <h4 class="card-title">All Reviews</h4>
+                                        </div>
+                                        <div class="dropdown">
+                                             <a href="#" class="dropdown-toggle btn btn-sm btn-outline-light rounded" data-bs-toggle="dropdown" aria-expanded="false">
+                                                  This Month
+                                             </a>
+                                             <div class="dropdown-menu dropdown-menu-end">
+                                                  <!-- item-->
+                                                  <a href="#!" class="dropdown-item">Download</a>
+                                                  <!-- item-->
+                                                  <a href="#!" class="dropdown-item">Export</a>
+                                                  <!-- item-->
+                                                  <a href="#!" class="dropdown-item">Import</a>
+                                             </div>
+                                        </div>
+                                   </div>
+                                   <div class="card-body p-0">
+                                        <div class="table-responsive">
+                                             <table class="table align-middle text-nowrap table-hover mb-0">
+                                                  <thead class="bg-light-subtle">
+                                                       <tr>
+                                                            <th style="width: 20px;">
+                                                                 <div class="form-check">
+                                                                      <input type="checkbox" class="form-check-input" id="customCheck1">
+                                                                      <label class="form-check-label" for="customCheck1"></label>
+                                                                 </div>
+                                                            </th>
+                                                            <th>Properties Photo &amp; Name</th>
+                                                            <th>Date</th>
+                                                            <th>Customer Name</th>
+                                                            <th>Property Address</th>
+                                                            <th>Rating</th>
+                                                            <th class="w-25">Review</th>
+                                                            <th>Status</th>
+                                                            <th>Action</th>
+                                                       </tr>
+                                                  </thead>
+                                                  <tbody>
+                                                       <tr>
+                                                            <td>
+                                                                 <div class="form-check">
+                                                                      <input type="checkbox" class="form-check-input" id="customCheck1">
+                                                                      <label class="form-check-label" for="customCheck1">&nbsp;</label>
+                                                                 </div>
+                                                            </td>
+                                                            <td>
+                                                                 <div class="d-flex align-items-center gap-2">
+                                                                      <div>
+                                                                           <img src="assets/images/properties/p-2.jpg" alt="" class="avatar-md rounded border border-light border-3">
+                                                                      </div>
+                                                                      <div>
+                                                                           <a href="#!" class="text-dark fw-medium fs-15">Greenwood Villas</a>
+                                                                      </div>
+                                                                 </div>
+                                                            </td>
+                                                            <td>20/07/2023</td>
+                                                            <td>Michael B. Carter</td>
+                                                            <td>220 Hillside Ave, Orlando</td>
+                                                            <td>4.8/5</td>
+                                                            <td>
+                                                                 <ul class="d-flex text-warning m-0 fs-5 list-unstyled">
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                 </ul>
+                                                                 <p class="my-1 text-dark fw-semibold">Perfect Getaway</p>
+                                                                 <p class="text-wrap mb-0">"A peaceful retreat with stunning views and top-notch facilities."</p>
+                                                            </td>
+                                                            <td><span class="badge bg-success-subtle text-success py-1 px-2 fs-12">Published</span></td>
+                                                            <td>
+                                                                 <div class="d-flex gap-2">
+                                                                      <a href="#!" class="btn btn-light btn-sm"><i class="iconoir-eye fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-primary btn-sm"><i class="iconoir-edit-pencil  fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-danger btn-sm"><i class="iconoir-trash fs-18"></i></a>
+                                                                 </div>
+                                                            </td>
+                                                       </tr>
+
+                                                       <tr>
+                                                            <td>
+                                                                 <div class="form-check">
+                                                                      <input type="checkbox" class="form-check-input" id="customCheck2">
+                                                                      <label class="form-check-label" for="customCheck2">&nbsp;</label>
+                                                                 </div>
+                                                            </td>
+                                                            <td>
+                                                                 <div class="d-flex align-items-center gap-2">
+                                                                      <div>
+                                                                           <img src="assets/images/properties/p-3.jpg" alt="" class="avatar-md rounded border border-light border-3">
+                                                                      </div>
+                                                                      <div>
+                                                                           <a href="#!" class="text-dark fw-medium fs-15">Sunset Heights</a>
+                                                                      </div>
+                                                                 </div>
+                                                            </td>
+                                                            <td>08/09/2023</td>
+                                                            <td>Jessica L. Moore</td>
+                                                            <td>18 Sunset Blvd, Miami</td>
+                                                            <td>4.7/5</td>
+                                                            <td>
+                                                                 <ul class="d-flex text-warning m-0 fs-5 list-unstyled">
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-half-line"></i></li>
+                                                                 </ul>
+                                                                 <p class="my-1 text-dark fw-semibold">Luxury Living</p>
+                                                                 <p class="text-wrap mb-0">"The best decision I've made. The interior design is stunning."</p>
+                                                            </td>
+                                                            <td><span class="badge bg-warning-subtle text-warning py-1 px-2 fs-12">Pending</span></td>
+                                                            <td>
+                                                                 <div class="d-flex gap-2">
+                                                                      <a href="#!" class="btn btn-light btn-sm"><i class="iconoir-eye fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-primary btn-sm"><i class="iconoir-edit-pencil  fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-danger btn-sm"><i class="iconoir-trash fs-18"></i></a>
+                                                                 </div>
+                                                            </td>
+                                                       </tr>
+
+                                                       <tr>
+                                                            <td>
+                                                                 <div class="form-check">
+                                                                      <input type="checkbox" class="form-check-input" id="customCheck3">
+                                                                      <label class="form-check-label" for="customCheck3">&nbsp;</label>
+                                                                 </div>
+                                                            </td>
+                                                            <td>
+                                                                 <div class="d-flex align-items-center gap-2">
+                                                                      <div>
+                                                                           <img src="assets/images/properties/p-4.jpg" alt="" class="avatar-md rounded border border-light border-3">
+                                                                      </div>
+                                                                      <div>
+                                                                           <a href="#!" class="text-dark fw-medium fs-15">Ocean Breeze Condo</a>
+                                                                      </div>
+                                                                 </div>
+                                                            </td>
+                                                            <td>12/01/2024</td>
+                                                            <td>David R. Kim</td>
+                                                            <td>500 Beach Rd, Malibu</td>
+                                                            <td>4.6/5</td>
+                                                            <td>
+                                                                 <ul class="d-flex text-warning m-0 fs-5 list-unstyled">
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-half-line"></i></li>
+                                                                 </ul>
+                                                                 <p class="my-1 text-dark fw-semibold">Serene Escape</p>
+                                                                 <p class="text-wrap mb-0">"Waking up to the sound of waves every morning is a dream come true."</p>
+                                                            </td>
+                                                            <td><span class="badge bg-danger-subtle text-danger py-1 px-2 fs-12">Rejected</span></td>
+                                                            <td>
+                                                                 <div class="d-flex gap-2">
+                                                                      <a href="#!" class="btn btn-light btn-sm"><i class="iconoir-eye fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-primary btn-sm"><i class="iconoir-edit-pencil  fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-danger btn-sm"><i class="iconoir-trash fs-18"></i></a>
+                                                                 </div>
+                                                            </td>
+                                                       </tr>
+
+                                                       <tr>
+                                                            <td>
+                                                                 <div class="form-check">
+                                                                      <input type="checkbox" class="form-check-input" id="customCheck4">
+                                                                      <label class="form-check-label" for="customCheck4">&nbsp;</label>
+                                                                 </div>
+                                                            </td>
+                                                            <td>
+                                                                 <div class="d-flex align-items-center gap-2">
+                                                                      <div>
+                                                                           <img src="assets/images/properties/p-5.jpg" alt="" class="avatar-md rounded border border-light border-3">
+                                                                      </div>
+                                                                      <div>
+                                                                           <a href="#!" class="text-dark fw-medium fs-15">Maplewood Estate</a>
+                                                                      </div>
+                                                                 </div>
+                                                            </td>
+                                                            <td>05/11/2023</td>
+                                                            <td>Sarah J. Adams</td>
+                                                            <td>102 Maple St, Denver</td>
+                                                            <td>4.9/5</td>
+                                                            <td>
+                                                                 <ul class="d-flex text-warning m-0 fs-5 list-unstyled">
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                 </ul>
+                                                                 <p class="my-1 text-dark fw-semibold">Elegant & Spacious</p>
+                                                                 <p class="text-wrap mb-0">"Spacious home with great design. Perfect for families."</p>
+                                                            </td>
+                                                            <td><span class="badge bg-success-subtle text-success py-1 px-2 fs-12">Published</span></td>
+                                                            <td>
+                                                                 <div class="d-flex gap-2">
+                                                                      <a href="#!" class="btn btn-light btn-sm"><i class="iconoir-eye fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-primary btn-sm"><i class="iconoir-edit-pencil  fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-danger btn-sm"><i class="iconoir-trash fs-18"></i></a>
+                                                                 </div>
+                                                            </td>
+                                                       </tr>
+
+                                                       <tr>
+                                                            <td>
+                                                                 <div class="form-check">
+                                                                      <input type="checkbox" class="form-check-input" id="customCheck5">
+                                                                      <label class="form-check-label" for="customCheck5">&nbsp;</label>
+                                                                 </div>
+                                                            </td>
+                                                            <td>
+                                                                 <div class="d-flex align-items-center gap-2">
+                                                                      <div>
+                                                                           <img src="assets/images/properties/p-6.jpg" alt="" class="avatar-md rounded border border-light border-3">
+                                                                      </div>
+                                                                      <div>
+                                                                           <a href="#!" class="text-dark fw-medium fs-15">Horizon Towers</a>
+                                                                      </div>
+                                                                 </div>
+                                                            </td>
+                                                            <td>22/06/2023</td>
+                                                            <td>Robert P. Garcia</td>
+                                                            <td>670 Skyline Ave, Seattle</td>
+                                                            <td>4.4/5</td>
+                                                            <td>
+                                                                 <ul class="d-flex text-warning m-0 fs-5 list-unstyled">
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-half-line"></i></li>
+                                                                 </ul>
+                                                                 <p class="my-1 text-dark fw-semibold">Modern City Living</p>
+                                                                 <p class="text-wrap mb-0">"A fantastic location with incredible skyline views."</p>
+                                                            </td>
+                                                            <td><span class="badge bg-warning-subtle text-warning py-1 px-2 fs-12">Pending</span></td>
+                                                            <td>
+                                                                 <div class="d-flex gap-2">
+                                                                      <a href="#!" class="btn btn-light btn-sm"><i class="iconoir-eye fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-primary btn-sm"><i class="iconoir-edit-pencil  fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-danger btn-sm"><i class="iconoir-trash fs-18"></i></a>
+                                                                 </div>
+                                                            </td>
+                                                       </tr>
+
+                                                       <tr>
+                                                            <td>
+                                                                 <div class="form-check">
+                                                                      <input type="checkbox" class="form-check-input" id="customCheck6">
+                                                                      <label class="form-check-label" for="customCheck6">&nbsp;</label>
+                                                                 </div>
+                                                            </td>
+                                                            <td>
+                                                                 <div class="d-flex align-items-center gap-2">
+                                                                      <div>
+                                                                           <img src="assets/images/properties/p-7.jpg" alt="" class="avatar-md rounded border border-light border-3">
+                                                                      </div>
+                                                                      <div>
+                                                                           <a href="#!" class="text-dark fw-medium fs-15">Lakeview Manor</a>
+                                                                      </div>
+                                                                 </div>
+                                                            </td>
+                                                            <td>10/12/2023</td>
+                                                            <td>Emily R. Stone</td>
+                                                            <td>55 Lake Rd, Chicago</td>
+                                                            <td>4.3/5</td>
+                                                            <td>
+                                                                 <ul class="d-flex text-warning m-0 fs-5 list-unstyled">
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-line"></i></li>
+                                                                 </ul>
+                                                                 <p class="my-1 text-dark fw-semibold">Scenic & Quiet</p>
+                                                                 <p class="text-wrap mb-0">"A great place to relax, with fantastic lake views."</p>
+                                                            </td>
+                                                            <td><span class="badge bg-danger-subtle text-danger py-1 px-2 fs-12">Rejected</span></td>
+                                                            <td>
+                                                                 <div class="d-flex gap-2">
+                                                                      <a href="#!" class="btn btn-light btn-sm"><i class="iconoir-eye fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-primary btn-sm"><i class="iconoir-edit-pencil  fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-danger btn-sm"><i class="iconoir-trash fs-18"></i></a>
+                                                                 </div>
+                                                            </td>
+                                                       </tr>
+
+                                                       <tr>
+                                                            <td>
+                                                                 <div class="form-check">
+                                                                      <input type="checkbox" class="form-check-input" id="customCheck7">
+                                                                      <label class="form-check-label" for="customCheck7">&nbsp;</label>
+                                                                 </div>
+                                                            </td>
+                                                            <td>
+                                                                 <div class="d-flex align-items-center gap-2">
+                                                                      <div>
+                                                                           <img src="assets/images/properties/p-8.jpg" alt="" class="avatar-md rounded border border-light border-3">
+                                                                      </div>
+                                                                      <div>
+                                                                           <a href="#!" class="text-dark fw-medium fs-15">The Ivy Residences</a>
+                                                                      </div>
+                                                                 </div>
+                                                            </td>
+                                                            <td>02/05/2023</td>
+                                                            <td>Daniel M. Lopez</td>
+                                                            <td>14 Ivy Lane, Austin</td>
+                                                            <td>4.2/5</td>
+                                                            <td>
+                                                                 <ul class="d-flex text-warning m-0 fs-5 list-unstyled">
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-fill"></i></li>
+                                                                      <li><i class="ri-star-half-line"></i></li>
+                                                                      <li><i class="ri-star-line"></i></li>
+                                                                 </ul>
+                                                                 <p class="my-1 text-dark fw-semibold">Great Investment</p>
+                                                                 <p class="text-wrap mb-0">"Solid property in a prime location, a great investment opportunity."</p>
+                                                            </td>
+                                                            <td><span class="badge bg-success-subtle text-success py-1 px-2 fs-12">Published</span></td>
+                                                            <td>
+                                                                 <div class="d-flex gap-2">
+                                                                      <a href="#!" class="btn btn-light btn-sm"><i class="iconoir-eye fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-primary btn-sm"><i class="iconoir-edit-pencil  fs-18"></i></a>
+                                                                      <a href="#!" class="btn btn-soft-danger btn-sm"><i class="iconoir-trash fs-18"></i></a>
+                                                                 </div>
+                                                            </td>
+                                                       </tr>
+
+                                                  </tbody>
+                                             </table>
+                                        </div>
+                                        <!-- end table-responsive -->
+                                   </div>
+                                   <div class="card-footer">
+                                        <nav aria-label="Page navigation example">
+                                             <ul class="pagination justify-content-end mb-0">
+                                                  <li class="page-item"><a class="page-link" href="javascript:void(0);">Previous</a></li>
+                                                  <li class="page-item active"><a class="page-link" href="javascript:void(0);">1</a></li>
+                                                  <li class="page-item"><a class="page-link" href="javascript:void(0);">2</a></li>
+                                                  <li class="page-item"><a class="page-link" href="javascript:void(0);">3</a></li>
+                                                  <li class="page-item"><a class="page-link" href="javascript:void(0);">Next</a></li>
+                                             </ul>
+                                        </nav>
+                                   </div>
+                              </div>
+                         </div>
+
+                    </div>
+
+               </div>
+               <!-- End Container Fluid -->
+
+               @@include("partials/footer.html")
+
+          </div>
+          <!-- ==================================================== -->
+          <!-- End Page Content -->
+          <!-- ==================================================== -->
+
+     </div>
+     <!-- END Wrapper -->
+
+     @@include("partials/vendor-scripts.html")
+
+</body>
+
+</html>
